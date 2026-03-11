@@ -1,0 +1,100 @@
+[2026-03-11 22:02:03] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/sys/yyRealTimeValue_list.jsp?key1=&shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0&pagesize=100&key5=2026-2-1&key6=2026-2-28&page=2 "HTTP/1.1 302 "
+[2026-03-11 22:02:03] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/sys/yyRealTimeValue_list.jsp?key1=&shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0&pagesize=100&key5=2026-2-1&key6=2026-2-28&page=3 "HTTP/1.1 302 "
+[2026-03-11 22:02:03] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/sys/yyRealTimeValue_list.jsp?key1=&shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0&pagesize=100&key5=2026-2-1&key6=2026-2-28&page=1 "HTTP/1.1 302 "
+[2026-03-11 22:02:03] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/sys_login.jsp?from=/sys/yyRealTimeValue_list.jsp____key1=__shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0__pagesize=100__key5=2026-2-1__key6=2026-2-28__page=2 "HTTP/1.1 302 "
+[2026-03-11 22:02:03] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/sys_login.jsp?from=/sys/yyRealTimeValue_list.jsp____key1=__shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0__pagesize=100__key5=2026-2-1__key6=2026-2-28__page=3 "HTTP/1.1 302 "
+[2026-03-11 22:02:03] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/sys_login.jsp?from=/sys/yyRealTimeValue_list.jsp____key1=__shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0__pagesize=100__key5=2026-2-1__key6=2026-2-28__page=1 "HTTP/1.1 302 "
+[2026-03-11 22:02:03] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/error.jsp?c=querysafe "HTTP/1.1 200 "
+[2026-03-11 22:02:03] [root] - INFO - 开始解析 HTML 内容
+[2026-03-11 22:02:03] [root] - INFO - 找到 0 个 tr 标签
+[2026-03-11 22:02:03] [root] - INFO - 完成解析 HTML 内容
+
+[2026-03-11 22:02:03] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/error.jsp?c=querysafe "HTTP/1.1 200 "
+[2026-03-11 22:02:03] [root] - INFO - 开始解析 HTML 内容
+[2026-03-11 22:02:03] [root] - INFO - 找到 0 个 tr 标签
+[2026-03-11 22:02:03] [root] - INFO - 完成解析 HTML 内容
+
+[2026-03-11 22:02:03] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/sys/yyRealTimeValue_list.jsp?key1=&shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0&pagesize=100&key5=2026-2-1&key6=2026-2-28&page=4 "HTTP/1.1 302 "
+[2026-03-11 22:02:03] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/sys/yyRealTimeValue_list.jsp?key1=&shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0&pagesize=100&key5=2026-2-1&key6=2026-2-28&page=5 "HTTP/1.1 302 "
+[2026-03-11 22:02:03] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/sys_login.jsp?from=/sys/yyRealTimeValue_list.jsp____key1=__shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0__pagesize=100__key5=2026-2-1__key6=2026-2-28__page=4 "HTTP/1.1 302 "
+[2026-03-11 22:02:03] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/sys_login.jsp?from=/sys/yyRealTimeValue_list.jsp____key1=__shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0__pagesize=100__key5=2026-2-1__key6=2026-2-28__page=5 "HTTP/1.1 302 "
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/error.jsp?c=querysafe "HTTP/1.1 200 "
+[2026-03-11 22:02:04] [root] - INFO - 开始解析 HTML 内容
+[2026-03-11 22:02:04] [root] - INFO - 找到 0 个 tr 标签
+[2026-03-11 22:02:04] [root] - INFO - 完成解析 HTML 内容
+
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/error.jsp?c=querysafe "HTTP/1.1 200 "
+[2026-03-11 22:02:04] [root] - INFO - 开始解析 HTML 内容
+[2026-03-11 22:02:04] [root] - INFO - 找到 0 个 tr 标签
+[2026-03-11 22:02:04] [root] - INFO - 完成解析 HTML 内容
+
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/sys/yyRealTimeValue_list.jsp?key1=&shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0&pagesize=100&key5=2026-2-1&key6=2026-2-28&page=6 "HTTP/1.1 302 "
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/sys/yyRealTimeValue_list.jsp?key1=&shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0&pagesize=100&key5=2026-2-1&key6=2026-2-28&page=7 "HTTP/1.1 302 "
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/sys_login.jsp?from=/sys/yyRealTimeValue_list.jsp____key1=__shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0__pagesize=100__key5=2026-2-1__key6=2026-2-28__page=6 "HTTP/1.1 302 "
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/sys_login.jsp?from=/sys/yyRealTimeValue_list.jsp____key1=__shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0__pagesize=100__key5=2026-2-1__key6=2026-2-28__page=7 "HTTP/1.1 302 "
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/error.jsp?c=querysafe "HTTP/1.1 200 "
+[2026-03-11 22:02:04] [root] - INFO - 开始解析 HTML 内容
+[2026-03-11 22:02:04] [root] - INFO - 找到 0 个 tr 标签
+[2026-03-11 22:02:04] [root] - INFO - 完成解析 HTML 内容
+
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/error.jsp?c=querysafe "HTTP/1.1 200 "
+[2026-03-11 22:02:04] [root] - INFO - 开始解析 HTML 内容
+[2026-03-11 22:02:04] [root] - INFO - 找到 0 个 tr 标签
+[2026-03-11 22:02:04] [root] - INFO - 完成解析 HTML 内容
+
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/sys/yyRealTimeValue_list.jsp?key1=&shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0&pagesize=100&key5=2026-2-1&key6=2026-2-28&page=9 "HTTP/1.1 302 "
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/error.jsp?c=querysafe "HTTP/1.1 200 "
+[2026-03-11 22:02:04] [root] - INFO - 开始解析 HTML 内容
+[2026-03-11 22:02:04] [root] - INFO - 找到 0 个 tr 标签
+[2026-03-11 22:02:04] [root] - INFO - 完成解析 HTML 内容
+
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/sys/yyRealTimeValue_list.jsp?key1=&shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0&pagesize=100&key5=2026-2-1&key6=2026-2-28&page=10 "HTTP/1.1 302 "
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/sys_login.jsp?from=/sys/yyRealTimeValue_list.jsp____key1=__shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0__pagesize=100__key5=2026-2-1__key6=2026-2-28__page=9 "HTTP/1.1 302 "
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/sys_login.jsp?from=/sys/yyRealTimeValue_list.jsp____key1=__shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0__pagesize=100__key5=2026-2-1__key6=2026-2-28__page=10 "HTTP/1.1 302 "
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/error.jsp?c=querysafe "HTTP/1.1 200 "
+[2026-03-11 22:02:04] [root] - INFO - 开始解析 HTML 内容
+[2026-03-11 22:02:04] [root] - INFO - 找到 0 个 tr 标签
+[2026-03-11 22:02:04] [root] - INFO - 完成解析 HTML 内容
+
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/sys/yyRealTimeValue_list.jsp?key1=&shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0&pagesize=100&key5=2026-2-1&key6=2026-2-28&page=11 "HTTP/1.1 302 "
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/error.jsp?c=querysafe "HTTP/1.1 200 "
+[2026-03-11 22:02:04] [root] - INFO - 开始解析 HTML 内容
+[2026-03-11 22:02:04] [root] - INFO - 找到 0 个 tr 标签
+[2026-03-11 22:02:04] [root] - INFO - 完成解析 HTML 内容
+
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/sys_login.jsp?from=/sys/yyRealTimeValue_list.jsp____key1=__shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0__pagesize=100__key5=2026-2-1__key6=2026-2-28__page=11 "HTTP/1.1 302 "
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/sys/yyRealTimeValue_list.jsp?key1=&shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0&pagesize=100&key5=2026-2-1&key6=2026-2-28&page=12 "HTTP/1.1 302 "
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/error.jsp?c=querysafe "HTTP/1.1 200 "
+[2026-03-11 22:02:04] [root] - INFO - 开始解析 HTML 内容
+[2026-03-11 22:02:04] [root] - INFO - 找到 0 个 tr 标签
+[2026-03-11 22:02:04] [root] - INFO - 完成解析 HTML 内容
+
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/sys_login.jsp?from=/sys/yyRealTimeValue_list.jsp____key1=__shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0__pagesize=100__key5=2026-2-1__key6=2026-2-28__page=12 "HTTP/1.1 302 "
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/sys/yyRealTimeValue_list.jsp?key1=&shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0&pagesize=100&key5=2026-2-1&key6=2026-2-28&page=13 "HTTP/1.1 302 "
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/error.jsp?c=querysafe "HTTP/1.1 200 "
+[2026-03-11 22:02:04] [root] - INFO - 开始解析 HTML 内容
+[2026-03-11 22:02:04] [root] - INFO - 找到 0 个 tr 标签
+[2026-03-11 22:02:04] [root] - INFO - 完成解析 HTML 内容
+
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/sys/yyRealTimeValue_list.jsp?key1=&shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0&pagesize=100&key5=2026-2-1&key6=2026-2-28&page=14 "HTTP/1.1 302 "
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/sys_login.jsp?from=/sys/yyRealTimeValue_list.jsp____key1=__shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0__pagesize=100__key5=2026-2-1__key6=2026-2-28__page=13 "HTTP/1.1 302 "
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/sys_login.jsp?from=/sys/yyRealTimeValue_list.jsp____key1=__shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0__pagesize=100__key5=2026-2-1__key6=2026-2-28__page=14 "HTTP/1.1 302 "
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/sys/yyRealTimeValue_list.jsp?key1=&shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0&pagesize=100&key5=2026-2-1&key6=2026-2-28&page=8 "HTTP/1.1 302 "
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/error.jsp?c=querysafe "HTTP/1.1 200 "
+[2026-03-11 22:02:04] [root] - INFO - 开始解析 HTML 内容
+[2026-03-11 22:02:04] [root] - INFO - 找到 0 个 tr 标签
+[2026-03-11 22:02:04] [root] - INFO - 完成解析 HTML 内容
+
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/sys_login.jsp?from=/sys/yyRealTimeValue_list.jsp____key1=__shop=%25E6%25A3%2592%25E7%25BA%25A6%25E7%25BF%25B0__pagesize=100__key5=2026-2-1__key6=2026-2-28__page=8 "HTTP/1.1 302 "
+[2026-03-11 22:02:04] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/error.jsp?c=querysafe "HTTP/1.1 200 "
+[2026-03-11 22:02:04] [root] - INFO - 开始解析 HTML 内容
+[2026-03-11 22:02:04] [root] - INFO - 找到 0 个 tr 标签
+[2026-03-11 22:02:04] [root] - INFO - 完成解析 HTML 内容
+
+[2026-03-11 22:02:05] [httpx] - INFO - HTTP Request: GET https://xhhb.xh.sh.cn/main/error.jsp?c=querysafe "HTTP/1.1 200 "
+[2026-03-11 22:02:05] [root] - INFO - 开始解析 HTML 内容
+[2026-03-11 22:02:05] [root] - INFO - 找到 0 个 tr 标签
+[2026-03-11 22:02:05] [root] - INFO - 完成解析 HTML 内容
+
+[2026-03-11 22:02:05] [root] - INFO - 数据总数为: 0
+[2026-03-11 22:02:05] [root] - INFO - 总用时: 2.6202497000340372

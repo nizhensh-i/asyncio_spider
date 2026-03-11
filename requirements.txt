@@ -1,0 +1,6 @@
+requests
+BeautifulSoup4
+sqlalchemy
+wrapt
+httpx
+tqdm
